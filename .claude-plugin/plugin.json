@@ -1,0 +1,12 @@
+{
+  "name": "autoclip",
+  "version": "1.0.0",
+  "description": "Turn long videos, podcasts, webinars and links into vertical shorts with burned-in captions, covers, post text and ZIP publish kits. Runs the official AutoClip engine locally; the agent picks the moments itself, no extra AI key.",
+  "author": { "name": "Codext GmbH", "url": "https://codext.de" },
+  "homepage": "https://github.com/codextde/autoclip-plugin",
+  "repository": "https://github.com/codextde/autoclip-plugin",
+  "license": "MIT",
+  "keywords": ["video", "clips", "shorts", "reels", "tiktok", "captions", "ffmpeg", "autoclip"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
