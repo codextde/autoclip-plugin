@@ -5,7 +5,7 @@ description: Turn a long video (podcast, interview, webinar, talk, screen record
 
 # AutoClip: long video to ready-to-post shorts
 
-The `autoclip` MCP server (tools `mcp__plugin_autoclip_autoclip__*`, short names below) runs the open-source AutoClip engine on this computer. Transcription (local Whisper), speaker reframing, captions, covers and rendering are all local. **You** pick the moments: AutoClip is not given any AI key, so never use `start_quick_output`, `clip_video` or `start_clip_job` (they need one and fail).
+The `autoclip` MCP server (tools `mcp__plugin_autoclip-godmode_autoclip__*`, short names below) runs the open-source AutoClip engine on this computer. Transcription (local Whisper), speaker reframing, captions, covers and rendering are all local. **You** pick the moments: AutoClip is not given any AI key, so never use `start_quick_output`, `clip_video` or `start_clip_job` (they need one and fail).
 
 ## Flow
 

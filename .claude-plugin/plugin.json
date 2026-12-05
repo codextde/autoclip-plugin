@@ -1,5 +1,5 @@
 {
-  "name": "autoclip",
+  "name": "autoclip-godmode",
   "version": "1.0.0",
   "description": "Turn long videos, podcasts, webinars and links into vertical shorts with burned-in captions, covers, post text and ZIP publish kits. Runs the official AutoClip engine locally; the agent picks the moments itself, no extra AI key.",
   "author": { "name": "Codext GmbH", "url": "https://codext.de" },
